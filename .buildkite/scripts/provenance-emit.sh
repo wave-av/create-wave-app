@@ -14,8 +14,8 @@
 #
 # HONESTY NOTES (v1, all reversible):
 # - The manifest claims exit 0 for every step: this step runs only when all
-#   of them passed (this pipeline has no conditional steps, so the list is
-#   static).
+#   of them passed. The list is static, so it leaves out pr-text-guard,
+#   which runs on pull request builds only and checks no file of the commit.
 # - Self (provenance-emit) is listed exit 0: any DELIVERED artifact implies
 #   the emitter + upload both succeeded, so the step exited 0. Local-only
 #   files from failed runs never leave the ephemeral agent.

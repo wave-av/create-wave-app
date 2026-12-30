@@ -32,6 +32,13 @@
       "timeout": 5
     },
     {
+      "key": "pr-text-guard",
+      "label": ":speech_balloon: pull request title and description",
+      "script": ".buildkite/scripts/pr-text-guard.sh",
+      "timeout": 5,
+      "pr_only": true
+    },
+    {
       "key": "provenance-emit",
       "label": ":scroll: provenance emit (O1)",
       "script": ".buildkite/scripts/provenance-emit.sh",
